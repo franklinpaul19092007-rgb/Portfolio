@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Franklin Paul B| Professional Portfolio</title>
+
+<style>
+/* ===== COLOR SYSTEM (PROFESSIONAL) ===== */
+:root {
+    --primary: #083ff5;     /* Deep Blue */
+    --secondary: #09d4f7;   /* Cyan */
+    --dark: #0f172a;        /* Navy */
+    --light: #f8fafc;       /* Soft white */
+    --text: #1e293b;
+    --muted: #64748b;
+    --card: #ffffff;
+}
+
+/* ===== BASE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+}
+
+body {
+    background: var(--light);
+    color: var(--text);
+}
+
+/* ===== HEADER ===== */
+header {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: white;
+    padding: 90px 20px 70px;
+}
+
+.header-content {
+    max-width: 1100px;
+    margin: auto;
+}
+
+header h1 {
+    font-size: 3.2rem;
+    font-weight: 700;
+}
+
+header p {
+    margin-top: 12px;
+    font-size: 1.2rem;
+    opacity: 0.95;
+}
+
+/* ===== NAV ===== */
+nav {
+    background: white;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    max-width: 1100px;
+    margin: auto;
+    display: flex;
+    list-style: none;
+    padding: 15px 20px;
+}
+
+nav ul li {
+    margin-right: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--dark);
+    font-weight: 600;
+}
+
+nav ul li a:hover {
+    color: var(--primary);
+}
+
+/* ===== SECTIONS ===== */
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 80px 20px;
+}
+
+.section-title {
+    font-size: 2rem;
+    margin-bottom: 35px;
+    position: relative;
+}
+
+.section-title::after {
+    content: "";
+    width: 70px;
+    height: 4px;
+    background: linear-gradient(to right, var(--primary), var(--secondary));
+    position: absolute;
+    bottom: -10px;
+    left: 0;
+}
+
+/* ===== SUMMARY ===== */
+.summary {
+    max-width: 850px;
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+/* ===== SKILLS ===== */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 25px;
+}
+
+.skill-card {
+    background: var(--card);
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+    border-top: 4px solid var(--primary);
+}
+
+.skill-card h3 {
+    margin-bottom: 10px;
+}
+
+.skill-card p {
+    color: var(--muted);
+}
+
+/* ===== EXPERIENCE ===== */
+.experience-item {
+    background: var(--card);
+    padding: 30px;
+    border-radius: 14px;
+    margin-bottom: 25px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+    border-left: 5px solid var(--secondary);
+}
+
+.experience-item h3 {
+    font-size: 1.25rem;
+}
+
+.experience-item span {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
+
+/* ===== PROJECTS ===== */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.project-card {
+    background: var(--card);
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-8px);
+}
+
+.project-card h3 {
+    color: var(--primary);
+    margin-bottom: 10px;
+}
+
+/* ===== CONTACT ===== */
+.contact-box {
+    background: linear-gradient(135deg, var(--primary), var(--secondary));
+    color: white;
+    padding: 40px;
+    border-radius: 16px;
+}
+
+.contact-box p {
+    font-size: 1.05rem;
+    margin-bottom: 10px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: var(--dark);
+    color: #cbd5f5;
+    text-align: center;
+    padding: 25px;
+    font-size: 0.9rem;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 2.3rem;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="header-content">
+        <h1>Franklin Paul B</h1>
+        <p>Software Developer • Java & Web Technologies</p>
+    </div>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="#summary">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<section id="summary">
+    <h2 class="section-title">Professional Summary</h2>
+    <p class="summary">
+        Passionate and disciplined software developer with a strong foundation
+        in Java programming and modern web technologies. Focused on building
+        scalable, maintainable, and visually professional applications that
+        meet industry standards.
+    </p>
+</section>
+
+<section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="skills-grid">
+        <div class="skill-card">
+            <h3>Frontend</h3>
+            <p>HTML5, CSS3, JavaScript</p>
+        </div>
+        <div class="skill-card">
+            <h3>Backend</h3>
+            <p>Java, OOP Principles</p>
+        </div>
+        <div class="skill-card">
+            <h3>Tools</h3>
+            <p>Git, VS Code, Eclipse</p>
+        </div>
+        <div class="skill-card">
+            <h3>Professional Skills</h3>
+            <p>Problem Solving, Communication, Teamwork</p>
+        </div>
+    </div>
+</section>
+
+<section id="experience">
+    <h2 class="section-title">Experience & Education</h2>
+
+    <div class="experience-item">
+        <h3>Computer Science Student</h3>
+        <span>2023 – Present</span>
+        <p>
+            Building strong foundations in programming, databases,
+            and software engineering through academic learning.
+        </p>
+    </div>
+
+    <div class="experience-item">
+        <h3>Academic & Personal Projects</h3>
+        <span>Java & Web Development</span>
+        <p>
+            Developed multiple professional-grade projects following
+            clean code and design standards.
+        </p>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects-grid">
+        <div class="project-card">
+            <h3>Student Management System</h3>
+            <p>Java-based system designed using OOP concepts for managing
+               student data efficiently.</p>
+        </div>
+        <div class="project-card">
+            <h3>Professional Portfolio Website</h3>
+            <p>Modern responsive portfolio with clean UI and professional
+               color branding.</p>
+        </div>
+        <div class="project-card">
+            <h3>Calculator Application</h3>
+            <p>Logical Java application demonstrating core programming
+               fundamentals.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact</h2>
+    <div class="contact-box">
+        <p><strong>Email:</strong> franklinpaul@email.com</p>
+        <p><strong>Phone:</strong> +91 XXXXX XXXXX</p>
+        <p><strong>Location:</strong> India</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 B Franklin Paul • Professional Portfolio
+</footer>
+
+</body>
+</html>
